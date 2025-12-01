@@ -1,0 +1,12 @@
+[
+  {
+    "stripeConnectedAccountId": "acct_1A2B3C4D5E6F7G8H",
+    "quickbooksVendorId": "123",
+    "coachName": "Jane Doe"
+  },
+  {
+    "stripeConnectedAccountId": "acct_9Z8Y7X6W5V4U3T2S",
+    "quickbooksVendorId": "456",
+    "coachName": "John Smith"
+  }
+]
